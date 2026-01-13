@@ -1,0 +1,63 @@
+{
+  "blocked_ips": [
+    "10.0.0.99",
+    "192.168.1.100",
+    "172.16.1.50",
+    "203.0.113.100",
+    "10.12.12.13",
+    "127.0.0.2"
+  ],
+  "blocked_networks": [
+    "192.168.100.0/24",
+    "10.10.10.0/24"
+  ],
+  "metadata": {
+    "192.168.1.100": {
+      "reason": "Activité suspecte détectée - Multiple tentatives de connexion",
+      "added_date": "2025-12-04T10:30:00",
+      "added_by": "system",
+      "threat_level": "high",
+      "detection_count": 15,
+      "last_seen": "2025-12-04T10:25:00"
+    },
+    "10.0.0.99": {
+      "reason": "IP de test pour démonstration",
+      "added_date": "2025-12-04T09:00:00",
+      "added_by": "admin",
+      "threat_level": "low",
+      "detection_count": 3,
+      "last_seen": "2025-12-04T09:15:00"
+    },
+    "172.16.1.50": {
+      "reason": "Scan de ports détecté",
+      "added_date": "2025-12-04T08:45:00",
+      "added_by": "firewall_monitor",
+      "threat_level": "medium",
+      "detection_count": 7,
+      "last_seen": "2025-12-04T08:50:00"
+    },
+    "127.0.0.2": {
+      "reason": "Trafic localhost suspect",
+      "added_date": "2025-12-04T07:30:00",
+      "added_by": "heuristic_engine",
+      "threat_level": "medium",
+      "detection_count": 2,
+      "last_seen": "2025-12-04T07:35:00"
+    },
+    "203.0.113.100": {
+      "reason": "IP publique dans liste de réputation négative",
+      "added_date": "2025-12-03T15:20:00",
+      "added_by": "threat_intelligence",
+      "threat_level": "high",
+      "detection_count": 25,
+      "last_seen": "2025-12-04T10:20:00"
+    },
+    "10.12.12.13": {
+      "reason": "Ajout manuel via CLI",
+      "added_date": "2025-12-21T16:33:44.100153",
+      "added_by": "user",
+      "threat_level": "medium"
+    }
+  },
+  "last_updated": "2025-12-21T16:33:44.100153"
+}

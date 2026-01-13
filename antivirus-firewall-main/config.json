@@ -1,0 +1,32 @@
+{
+  "antivirus": {
+    "signatures_file": "data/signatures.txt",
+    "quarantine_dir": "quarantine",
+    "scan_chunk_size": 4096,
+    "log_file": "logs/antivirus.log",
+    "max_file_size": 104857600,
+    "excluded_extensions": [".exe", ".dll", ".sys"],
+    "scan_hidden_files": false
+  },
+  "firewall": {
+    "blocklist_file": "data/blocklist.json",
+    "log_file": "logs/firewall.log",
+    "monitor_interface": "0.0.0.0",
+    "monitor_port": 0,
+    "enable_raw_socket": false,
+    "log_all_connections": true
+  },
+  "logging": {
+    "level": "INFO",
+    "format": "%(asctime)s - %(name)s - %(levelname)s - %(message)s",
+    "console_colors": true,
+    "max_log_size": 10485760,
+    "backup_count": 3
+  },
+  "general": {
+    "project_name": "CyberSec Antivirus + Firewall",
+    "version": "1.0.0",
+    "enable_heuristics": false,
+    "performance_monitoring": true
+  }
+}

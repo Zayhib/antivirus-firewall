@@ -1,0 +1,46 @@
+# Base de signatures MD5 pour la détection de malwares
+# Format: hash_md5:nom_du_malware
+# 
+# Cette base contient des signatures fictives pour le projet académique
+# Dans un vrai antivirus, ces signatures viendraient de laboratoires
+# de sécurité et seraient mises à jour en continu.
+#
+# ATTENTION: Le hash EICAR est réel et sera détecté !
+
+# Hash du fichier test EICAR (signature réelle)
+44d88612fea8a8f36de82e1278abb02f:EICAR-TEST-FILE
+
+# Signatures fictives pour démonstration (NE PAS UTILISER EN PRODUCTION)
+5d41402abc4b2a76b9719d911017c592:Demo.Trojan.Hello
+098f6bcd4621d373cade4e832627b4f6:Demo.Virus.Test
+356a192b7913b04c54574d18c28d46e6:Demo.Malware.Sample
+da4b9237bacccdf19c0760cab7aec4a8:Demo.Rootkit.Hidden
+77de68daecd823babbb58edb1c8e14d7:Demo.Spyware.KeyLogger
+
+# Variantes de malwares fictifs
+6bd96f2dcd7e77b1f3df1b6a7f9b9f9f:Demo.Worm.Network
+a1b2c3d4e5f6789012345678901234567:Demo.Adware.Popup
+b1c2d3e4f5a6789012345678901234567:Demo.Ransomware.Crypto
+c1d2e3f4a5b6789012345678901234567:Demo.Backdoor.Remote
+d1e2f3a4b5c6789012345678901234567:Demo.Botnet.Zombie
+
+# Hash de fichiers système Windows (à des fins éducatives)
+# Ces hash sont fictifs et ne correspondent à aucun vrai fichier système
+1234567890abcdef1234567890abcdef:Demo.SystemFile.Infected
+fedcba0987654321fedcba0987654321:Demo.DLL.Malicious
+abcdef1234567890abcdef1234567890:Demo.EXE.Suspicious
+
+# Malwares ciblant des applications spécifiques (fictif)
+9876543210fedcba9876543210fedcba:Demo.Browser.Hijacker
+5432109876fedcba5432109876fedcba:Demo.Email.Worm
+1357924680acebd1357924680acebd:Demo.Office.Macro
+
+# Cryptominers fictifs
+2468135790bdfeca2468135790bdfeca:Demo.Miner.Bitcoin
+3691470258cefadb3691470258cefadb:Demo.Miner.Ethereum
+
+# NOTES IMPORTANTES:
+# - Tous les hash ci-dessus (sauf EICAR) sont fictifs
+# - En production, utilisez des bases de signatures vérifiées
+# - Mettez à jour régulièrement votre base de signatures
+# - Considérez l'utilisation de hash SHA-256 au lieu de MD5

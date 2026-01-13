@@ -1,0 +1,27 @@
+# Dépendances pour le projet Antivirus + Firewall
+# Bibliothèques tierces autorisées pour le projet académique
+
+# Interface utilisateur et affichage
+colorama>=0.4.4       # Couleurs dans le terminal pour logs lisibles
+tqdm>=4.64.0         # Barres de progression pour les scans
+
+# Visualisation et Analytics (NOUVEAU)
+matplotlib>=3.0.0     # Génération de graphiques pour le module analytics
+
+# Tests et qualité du code
+pytest>=7.0.0        # Framework de tests unitaires
+pytest-cov>=4.0.0    # Couverture de code pour les tests
+
+# Gestion de configuration (optionnel)
+pyyaml>=6.0          # Support YAML pour config avancée si nécessaire
+
+# Note: Les bibliothèques standards utilisées (pas besoin d'installer):
+# - hashlib (calcul MD5)
+# - socket (firewall réseau) 
+# - os, shutil (gestion fichiers)
+# - json (logs structurés)
+# - logging (système de logs)
+# - argparse (interface CLI)
+# - threading (monitoring en arrière-plan)
+# - datetime (timestamps)
+# - base64 (encodage images pour HTML)

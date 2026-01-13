@@ -1,0 +1,67 @@
+{
+  "generated_at": "2025-12-13T12:31:44.788658",
+  "performance": {
+    "total_scans": 4,
+    "total_files_scanned": 159,
+    "total_threats_detected": 5,
+    "files_infected": 3,
+    "files_suspicious": 2,
+    "average_speed": 29.25823877805396,
+    "average_scan_time": 1.3585916876792907,
+    "detection_rate": 3.1446540880503147
+  },
+  "malware_patterns": {
+    "total_malware_detected": 3,
+    "total_suspicious": 2,
+    "malware_types": {
+      "Trojan.Generic": 1,
+      "JS.Downloader": 1,
+      "Trojan.Win32": 1
+    },
+    "infection_by_extension": {
+      "[no extension]": 5
+    },
+    "heuristic_triggers": {},
+    "most_common_threats": [
+      [
+        "Trojan.Generic",
+        1
+      ],
+      [
+        "JS.Downloader",
+        1
+      ],
+      [
+        "Trojan.Win32",
+        1
+      ]
+    ],
+    "temporal_patterns": {
+      "11": 3,
+      "12": 0
+    }
+  },
+  "recommendations": [
+    {
+      "priority": "MEDIUM",
+      "category": "Mise à jour",
+      "title": "Mettre à jour la base de signatures",
+      "description": "3 malwares détectés. Assurez-vous d'avoir la dernière base de signatures.",
+      "impact": "Meilleure détection des nouvelles menaces"
+    },
+    {
+      "priority": "LOW",
+      "category": "Pratiques",
+      "title": "Planifier des scans réguliers",
+      "description": "Seulement 4 scan(s) effectué(s). Recommandation: Automatiser les scans quotidiens.",
+      "impact": "Protection continue"
+    },
+    {
+      "priority": "LOW",
+      "category": "Planification",
+      "title": "Optimiser le timing des scans",
+      "description": "Pic de détections à 11h. Planifier des scans avant ces heures critiques.",
+      "impact": "Prévention proactive"
+    }
+  ]
+}

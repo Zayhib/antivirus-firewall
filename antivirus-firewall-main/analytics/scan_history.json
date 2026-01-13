@@ -1,0 +1,74 @@
+[
+  {
+    "timestamp": "2025-12-13T11:44:02.145845",
+    "files_scanned": 150,
+    "files_infected": 3,
+    "files_suspicious": 2,
+    "total_size": 15000000,
+    "duration": 5.3,
+    "infected_files": [
+      {
+        "file": "test_files/malware1.exe",
+        "type": "signature",
+        "malware_name": "Trojan.Generic",
+        "confidence": "high"
+      },
+      {
+        "file": "test_files/malware2.js",
+        "type": "signature",
+        "malware_name": "JS.Downloader",
+        "confidence": "high"
+      },
+      {
+        "file": "test_files/malware3.dll",
+        "type": "signature",
+        "malware_name": "Trojan.Win32",
+        "confidence": "high"
+      }
+    ],
+    "suspicious_files": [
+      {
+        "file": "test_files/suspicious.docx",
+        "type": "heuristic",
+        "malware_name": "Suspicious.Macro",
+        "confidence": "medium"
+      },
+      {
+        "file": "test_files/suspicious.bat",
+        "type": "heuristic",
+        "malware_name": "Suspicious.Script",
+        "confidence": "medium"
+      }
+    ]
+  },
+  {
+    "timestamp": "2025-12-13T12:12:20.879999",
+    "files_scanned": 3,
+    "files_infected": 0,
+    "files_suspicious": 0,
+    "total_size": 477,
+    "duration": 0.04733109474182129,
+    "infected_files": [],
+    "suspicious_files": []
+  },
+  {
+    "timestamp": "2025-12-13T12:20:51.729998",
+    "files_scanned": 3,
+    "files_infected": 0,
+    "files_suspicious": 0,
+    "total_size": 477,
+    "duration": 0.04260516166687012,
+    "infected_files": [],
+    "suspicious_files": []
+  },
+  {
+    "timestamp": "2025-12-13T12:25:17.935614",
+    "files_scanned": 3,
+    "files_infected": 0,
+    "files_suspicious": 0,
+    "total_size": 477,
+    "duration": 0.04443049430847168,
+    "infected_files": [],
+    "suspicious_files": []
+  }
+]

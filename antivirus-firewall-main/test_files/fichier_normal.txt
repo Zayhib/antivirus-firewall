@@ -1,0 +1,9 @@
+Ceci est un fichier de test normal.
+Il contient du texte innocent et ne devrait pas être détecté comme malveillant.
+
+Contenu du fichier:
+- Texte simple
+- Pas de code malveillant
+- Juste pour tester le scanner
+
+Ce fichier devrait passer tous les scans antivirus sans problème.
